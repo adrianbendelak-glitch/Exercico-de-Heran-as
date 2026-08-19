@@ -1,1 +1,1 @@
-# Exercico-de-Heran-as
+# Exercico-de-Heranças
